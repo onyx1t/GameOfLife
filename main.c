@@ -30,6 +30,30 @@ void print_grid(Grid grid)
     }
 }
 
+void copy_grid(Grid grid, Grid clone)
+{
+    int row, col;
+    for (row = 0; row < MAXROW; row++)
+    {
+        for (col = 0; col < MAXCOL; col++)
+        {
+            clone[row][col] = grid[row][col];
+        }
+    }
+}
+
+void init(Grid grid)
+{
+    int row, col;
+    for (row = 0; row < MAXROW; row++)
+    {
+        for (col = 0; col < MAXCOL; col++)
+        {
+            grid[row][col] = DEAD;
+        }
+    }
+}
+
 int main()
 {
     Grid grid;
